@@ -3,5 +3,5 @@
 
 Documentation in progress
 
-+ [Preliminary workflow](workflow)
++ [Preliminary Workflow](workflow)
 + [Tentative Class Diagram](classes)

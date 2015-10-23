@@ -3,4 +3,4 @@
 
 Documentation in progress
 
-[Tentative Class Diagram](Kjelli/1337ago-assignment3-temp/wiki/classes)
+[Tentative Class Diagram](classes)

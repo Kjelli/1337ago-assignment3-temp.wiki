@@ -1,4 +1,5 @@
 # Tentative class definitions
+Definition of the classes and what properties they have.
 
 ## Documents
 

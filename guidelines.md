@@ -9,6 +9,6 @@ This document proceeds to explain some standards that should be kept to make the
 
 + To ensure stability and ease of debugging, we will use JUnit to write unit tests. The JUnit library is included with the code, contained in the lib folder.
 
-+ The point of writing unit tests is to ensure the implemented features are working as intended. **PROTIP:** write the tests before you implement the feature! Why? See [TDD - Test driven development].(https://en.wikipedia.org/wiki/Test-driven_development)
++ The point of writing unit tests is to ensure the implemented features are working as intended. **PROTIP:** write the tests before you implement the feature! Why? See [TDD - Test driven development](https://en.wikipedia.org/wiki/Test-driven_development).
 
 + For information on how to use JUnit, see [JUnit homepage](http://junit.org/)

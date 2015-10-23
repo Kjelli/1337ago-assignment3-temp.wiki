@@ -3,4 +3,5 @@
 
 Documentation in progress
 
-[Tentative Class Diagram](classes)
++ [Preliminary workflow](workflow)
++ [Tentative Class Diagram](classes)
